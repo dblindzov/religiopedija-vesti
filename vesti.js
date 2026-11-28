@@ -2,6 +2,12 @@
 window.rpVesti && window.rpVesti({
  "vesti": [
   {
+   "naslov": "Филм „Рамајана: Успон легенде“ подстакао глобалну расправу о верности светом епу",
+   "link": "https://5pasusa.blogspot.com/2026/11/blog-post_28.html",
+   "datum": "2026-11-28",
+   "slika": "slike/a2b725608fba463a.jpg"
+  },
+  {
    "naslov": "Ислам ће до 2035. претећи хришћанство као највећа религија на свету",
    "link": "https://5pasusa.blogspot.com/2026/11/2035.html",
    "datum": "2026-11-19",
@@ -42,12 +48,6 @@ window.rpVesti && window.rpVesti({
    "link": "https://5pasusa.blogspot.com/2026/11/blog-post_833.html",
    "datum": "2026-11-15",
    "slika": "slike/dbca2456bc941e7f.jpg"
-  },
-  {
-   "naslov": "Откривена Велика Исусова црква у Старој Донголи, највећи храм средњовековне Нубије",
-   "link": "https://5pasusa.blogspot.com/2026/11/blog-post_15.html",
-   "datum": "2026-11-15",
-   "slika": "slike/277cefc52025b1d7.jpg"
   }
  ]
 });
