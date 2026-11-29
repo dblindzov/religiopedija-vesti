@@ -2,6 +2,18 @@
 window.rpVesti && window.rpVesti({
  "vesti": [
   {
+   "naslov": "Миконос одао почаст Светој Катарини, заштитници жена које су некада водиле острво",
+   "link": "https://5pasusa.blogspot.com/2026/11/blog-post_29.html",
+   "datum": "2026-11-29",
+   "slika": "slike/c8f00c1bf711e155.jpg"
+  },
+  {
+   "naslov": "Хиљаде људи из Индије славе 557. рођендан оснивача сикизма Гуруа Нанака у Пакистану",
+   "link": "https://5pasusa.blogspot.com/2026/11/557.html",
+   "datum": "2026-11-29",
+   "slika": "slike/b6e7c3ce8bbcc9ca.jpg"
+  },
+  {
    "naslov": "Филм „Рамајана: Успон легенде“ подстакао глобалну расправу о верности светом епу",
    "link": "https://5pasusa.blogspot.com/2026/11/blog-post_28.html",
    "datum": "2026-11-28",
@@ -36,18 +48,6 @@ window.rpVesti && window.rpVesti({
    "link": "https://5pasusa.blogspot.com/2026/11/blog-post_19.html",
    "datum": "2026-11-19",
    "slika": "slike/efd4f626390b31ef.jpg"
-  },
-  {
-   "naslov": "Обновљен приступ видиковцу изнад манастира Светог Георгија Хозевита",
-   "link": "https://5pasusa.blogspot.com/2026/11/blog-post_163.html",
-   "datum": "2026-11-15",
-   "slika": "slike/4bc2384c366bf37d.jpg"
-  },
-  {
-   "naslov": "Мач Светог Михаила: света линија од Ирске до Свете земље",
-   "link": "https://5pasusa.blogspot.com/2026/11/blog-post_833.html",
-   "datum": "2026-11-15",
-   "slika": "slike/dbca2456bc941e7f.jpg"
   }
  ]
 });
