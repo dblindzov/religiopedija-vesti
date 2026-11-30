@@ -2,6 +2,18 @@
 window.rpVesti && window.rpVesti({
  "vesti": [
   {
+   "naslov": "Врховни суд Канаде потврдио квебечки закон о забрани верских симбола",
+   "link": "https://5pasusa.blogspot.com/2026/11/blog-post_843.html",
+   "datum": "2026-11-29",
+   "slika": "slike/00fd6b669c0507c8.jpg"
+  },
+  {
+   "naslov": "Кенијски вођа секте Пол Макензи осуђен за убиство из нехата 123 следбеника",
+   "link": "https://5pasusa.blogspot.com/2026/11/123.html",
+   "datum": "2026-11-29",
+   "slika": "slike/a21cb801c27b6e98.jpg"
+  },
+  {
    "naslov": "Миконос одао почаст Светој Катарини, заштитници жена које су некада водиле острво",
    "link": "https://5pasusa.blogspot.com/2026/11/blog-post_29.html",
    "datum": "2026-11-29",
@@ -36,18 +48,6 @@ window.rpVesti && window.rpVesti({
    "link": "https://5pasusa.blogspot.com/2026/11/blog-post_304.html",
    "datum": "2026-11-19",
    "slika": "slike/c74d005df170bf55.jpg"
-  },
-  {
-   "naslov": "Скривени живот жена у Кабулу: како пркосе талибанским забранама",
-   "link": "https://5pasusa.blogspot.com/2026/11/blog-post_533.html",
-   "datum": "2026-11-19",
-   "slika": "slike/1f622297d8f9eb70.jpg"
-  },
-  {
-   "naslov": "Да ли је Свети Јован Златоуст написао Литургију која носи његово име?",
-   "link": "https://5pasusa.blogspot.com/2026/11/blog-post_19.html",
-   "datum": "2026-11-19",
-   "slika": "slike/efd4f626390b31ef.jpg"
   }
  ]
 });
