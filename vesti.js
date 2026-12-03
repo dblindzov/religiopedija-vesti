@@ -2,6 +2,30 @@
 window.rpVesti && window.rpVesti({
  "vesti": [
   {
+   "naslov": "UNESCO уврстио ходочашће Црном Христу из Ескипуласа и мајанске сосове рекадос на листу нематеријалне баштине",
+   "link": "https://5pasusa.blogspot.com/2026/12/unesco.html",
+   "datum": "2026-12-03",
+   "slika": "slike/ff109d5efb48da65.jpg"
+  },
+  {
+   "naslov": "Израелски досељеници напали две цркве и манастир на Западној обали",
+   "link": "https://5pasusa.blogspot.com/2026/12/blog-post_03.html",
+   "datum": "2026-12-03",
+   "slika": "slike/083e4f6ae444a0a0.jpg"
+  },
+  {
+   "naslov": "Микеланђело сликао „скулпторском“ четком с више врхова",
+   "link": "https://5pasusa.blogspot.com/2026/12/blog-post.html",
+   "datum": "2026-12-03",
+   "slika": "slike/4c2835b0cd55a1fc.jpg"
+  },
+  {
+   "naslov": "Нага сахранили 39 предака враћених из оксфордског музеја",
+   "link": "https://5pasusa.blogspot.com/2026/12/39.html",
+   "datum": "2026-12-03",
+   "slika": "slike/41814a0046b6451f.jpg"
+  },
+  {
    "naslov": "Врховни суд Канаде потврдио квебечки закон о забрани верских симбола",
    "link": "https://5pasusa.blogspot.com/2026/11/blog-post_843.html",
    "datum": "2026-11-29",
@@ -24,30 +48,6 @@ window.rpVesti && window.rpVesti({
    "link": "https://5pasusa.blogspot.com/2026/11/557.html",
    "datum": "2026-11-29",
    "slika": "slike/b6e7c3ce8bbcc9ca.jpg"
-  },
-  {
-   "naslov": "Филм „Рамајана: Успон легенде“ подстакао глобалну расправу о верности светом епу",
-   "link": "https://5pasusa.blogspot.com/2026/11/blog-post_28.html",
-   "datum": "2026-11-28",
-   "slika": "slike/a2b725608fba463a.jpg"
-  },
-  {
-   "naslov": "Ислам ће до 2035. претећи хришћанство као највећа религија на свету",
-   "link": "https://5pasusa.blogspot.com/2026/11/2035.html",
-   "datum": "2026-11-19",
-   "slika": "slike/f18ed89a204ed4b4.jpg"
-  },
-  {
-   "naslov": "Базилика Светог Петра обележила 400 година од освећења",
-   "link": "https://5pasusa.blogspot.com/2026/11/400.html",
-   "datum": "2026-11-19",
-   "slika": "slike/886c24bf15d87321.jpg"
-  },
-  {
-   "naslov": "Литвански парламентарни одбор одбацио предлог о одузимању православних храмова",
-   "link": "https://5pasusa.blogspot.com/2026/11/blog-post_304.html",
-   "datum": "2026-11-19",
-   "slika": "slike/c74d005df170bf55.jpg"
   }
  ]
 });
